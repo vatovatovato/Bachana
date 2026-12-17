@@ -1,0 +1,63 @@
+
+div.cources-main-div {
+    width: 100%;
+    /* background-color: var(--lil-gray); */
+    margin-top: 40px;
+}
+
+h3.main-cources-title {
+    font-size: 30px;
+    color: white;
+    text-align: center;
+
+}
+
+
+/* cards design */
+div.course-card {
+    width: 230px;
+    height: 320px;
+    border-radius: 10px;
+    background-color: rgb(64, 59, 59);
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    gap: 10px;
+    justify-content: center;
+    color: white;
+}
+div.title-wrapper {
+    display: flex;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+div.course-icons {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    gap: 5px;
+}
+
+p.into-course {
+    text-align: center;
+}
+
+/* cards positioning in site */
+div.for-cards-flex {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+
+
+/* 
+.c-ic1 {transition: 1.0s;}
+.c-ic1:nth-child(1):hover {color: rgb(246, 50, 20);}
+.c-ic1:nth-child(2):hover{color: rgb(0, 171, 239);}
+.c-ic1:nth-child(3):hover{color: yellow;}
+.c-ic1:nth-child(4):hover{color: rgb(0, 136, 255);} */

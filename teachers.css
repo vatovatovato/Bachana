@@ -1,0 +1,65 @@
+
+div.teachers-main-div {
+    width: 100%;
+    background-color: rgb(254, 253, 253);
+    height: 700px; /*sheileba shecvla dawirdes*/
+}
+
+div.teachers-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+/* teacher card */
+
+p.teachers-title-p {
+    font-size: 25px;
+    text-align: center;
+    padding: 5px;
+    background-color: rgb(241, 241, 241);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+div.teachers-container {
+    display: flex;
+    gap: 95px;
+    margin-top: 30px;
+}
+div.teacher-div {
+    width: 200px;
+    height: 230px;
+    border-radius: 10px;
+    background-color: rgb(81, 80, 80);
+    text-align: center;
+    padding-top: 20px;
+    flex: 1 1 calc((230 - 40px) / 3); 
+}
+
+img.teacher-photo {
+    border: 2px solid black;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+p.teacher-name {
+    font-size: 20px;
+}
+
+p.teacher-info {
+    color: rgb(11, 10, 10);
+}
+
+
+/* photos */
+img.gus1 {filter: brightness(25%);}
+img.gus2 {filter: brightness(90%);}
+img.gus3 {filter: brightness(1000%);}
+img.gus4 {filter: brightness(60%); transform: rotate(180deg)} /*for design*/
+img.gus5 {filter: brightness(10%);}
+img.gus6 {filter: brightness(80%);}
